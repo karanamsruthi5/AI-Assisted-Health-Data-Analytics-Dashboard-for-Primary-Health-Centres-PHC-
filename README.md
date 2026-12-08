@@ -1,0 +1,2 @@
+# AI-Assisted-Health-Data-Analytics-Dashboard-for-Primary-Health-Centres-PHC-
+A Primary Health Centre (PHC) is a government healthcare facility providing basic medical services, especially in rural areas. It offers health check-ups, vaccinations, maternal care, and treatment for common diseases. This project uses AI and data analytics to manage health records, monitor diseases, and improve healthcare services.
